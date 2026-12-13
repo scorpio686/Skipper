@@ -1,0 +1,16 @@
+# Dépendances et build
+node_modules/
+dist/
+*.zip
+
+# Copies temporaires des captures d'écran (scripts/make-screenshots.mjs)
+*.__shot-*.html
+
+# Outils locaux et systèmes
+.impeccable/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

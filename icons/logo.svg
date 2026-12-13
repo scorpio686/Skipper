@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Skipper">
+  <defs>
+    <linearGradient id="sk-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e4047"/><stop offset="1" stop-color="#1a1b1e"/>
+    </linearGradient>
+    <linearGradient id="sk-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60636b"/><stop offset=".6" stop-color="#1a1b1e"/>
+    </linearGradient>
+    <radialGradient id="sk-glow"><stop offset="0" stop-color="#ffb020" stop-opacity=".5"/><stop offset="1" stop-color="#ffb020" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="3.8" y="3.8" width="120.4" height="120.4" rx="29.4" fill="url(#sk-rim)"/>
+  <rect x="5.8" y="5.8" width="116.4" height="116.4" rx="27.4" fill="url(#sk-body)"/>
+  <g fill="#ffb020" stroke="#ffb020" stroke-width="7.7" stroke-linejoin="round">
+    <polygon points="32,39.7 32,88.3 60.2,64"/><polygon points="58.9,39.7 58.9,88.3 87,64"/>
+  </g>
+  <rect x="87.7" y="39.7" width="10.2" height="48.6" rx="3.2" fill="#ffb020"/>
+  <circle cx="25.6" cy="25.6" r="16" fill="url(#sk-glow)"/>
+  <circle cx="25.6" cy="25.6" r="5.8" fill="#ffd68c"/>
+</svg>

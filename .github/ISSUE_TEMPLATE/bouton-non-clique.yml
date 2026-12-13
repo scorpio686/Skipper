@@ -1,0 +1,49 @@
+name: Un bouton n'est pas cliqué
+description: Skipper ne passe pas une intro, un résumé ou n'enchaîne pas l'épisode suivant.
+labels: [bug, sélecteurs]
+body:
+  - type: dropdown
+    id: plateforme
+    attributes:
+      label: Plateforme
+      options: [Netflix, Prime Video]
+    validations:
+      required: true
+  - type: dropdown
+    id: bouton
+    attributes:
+      label: Bouton concerné
+      options: [Passer l'intro, Passer le résumé, Épisode suivant, Autre]
+    validations:
+      required: true
+  - type: input
+    id: libelle
+    attributes:
+      label: Texte exact du bouton à l'écran
+      placeholder: "Passer l'intro"
+  - type: input
+    id: langue
+    attributes:
+      label: Langue de l'interface de la plateforme
+      placeholder: Français
+    validations:
+      required: true
+  - type: input
+    id: navigateur
+    attributes:
+      label: Navigateur et version
+      placeholder: Chrome 131, Brave 1.73, Edge 131…
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Skipper (pied de page de la popup)
+      placeholder: 2.0.1
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Ce qui se passe
+      description: Moment de l'épisode, vue fractionnée ou plein écran, délai réglé… Pas d'identifiant de compte ni de lien personnel.

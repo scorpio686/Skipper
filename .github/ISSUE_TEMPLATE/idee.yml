@@ -1,0 +1,15 @@
+name: Idée ou nouvelle plateforme
+description: Proposer une amélioration ou la prise en charge d'un autre service.
+labels: [amélioration]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+    validations:
+      required: true
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte
+      description: Pour une nouvelle plateforme, indiquez le domaine et, si possible, le HTML du bouton (outil « Inspecter »).

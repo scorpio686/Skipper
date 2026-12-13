@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Confidentialité — Skipper</title>
+  <script src="src/popup/theme.js"></script>
+  <link rel="preload" href="src/popup/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="src/popup/tokens.css">
+  <link rel="stylesheet" href="src/privacy/privacy.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.75"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10z"/></symbol>
+  </svg>
+
+  <header class="header">
+    <img class="logo" src="icons/logo.svg" alt="" width="36" height="36">
+    <p class="brand">Skipper <span class="tagline">Netflix · Prime Video</span></p>
+    <fieldset class="theme">
+      <legend class="sr">Thème</legend>
+      <label class="theme-opt" title="Thème automatique (système)">
+        <input class="sr" type="radio" name="theme" value="auto"><span class="sr">Automatique</span>
+        <svg aria-hidden="true"><use href="#i-auto"/></svg>
+      </label>
+      <label class="theme-opt" title="Thème clair">
+        <input class="sr" type="radio" name="theme" value="light"><span class="sr">Clair</span>
+        <svg aria-hidden="true"><use href="#i-sun"/></svg>
+      </label>
+      <label class="theme-opt" title="Thème sombre">
+        <input class="sr" type="radio" name="theme" value="dark"><span class="sr">Sombre</span>
+        <svg aria-hidden="true"><use href="#i-moon"/></svg>
+      </label>
+    </fieldset>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <h1>Confidentialité</h1>
+    <p class="updated">Mise à jour le <time datetime="2026-12-12">12 décembre 2026</time></p>
+
+    <section class="summary" aria-labelledby="en-bref">
+      <h2 id="en-bref">En bref</h2>
+      <ul>
+        <li><i class="led" aria-hidden="true"></i>Aucun historique de visionnage enregistré</li>
+        <li><i class="led" aria-hidden="true"></i>Aucune requête réseau, aucun outil d’analyse</li>
+        <li><i class="led" aria-hidden="true"></i>Seuls vos réglages sont conservés</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="donnees">
+      <h2 id="donnees">Données utilisées</h2>
+      <p>L’extension examine les éléments des pages Netflix et Prime Video pour détecter les boutons
+        permettant de passer l’introduction, le résumé ou de lancer l’épisode suivant.
+        Elle n’enregistre ni votre historique de visionnage, ni les titres regardés,
+        ni vos identifiants, ni vos informations de paiement.</p>
+    </section>
+
+    <section aria-labelledby="preferences">
+      <h2 id="preferences">Préférences et synchronisation</h2>
+      <p>Seuls les réglages sont enregistrés : activation de l’extension, de chaque
+        plateforme et de chaque action, et délai avant le clic. Ils sont stockés avec l’API
+        <code>chrome.storage.sync</code>. Si la synchronisation Chrome est activée, Chrome peut
+        les synchroniser via les services de Google entre vos navigateurs connectés.
+        Sinon, ils restent stockés localement. Le choix du thème de la fenêtre
+        (automatique, clair ou sombre) est conservé uniquement sur cet appareil.</p>
+    </section>
+
+    <section aria-labelledby="transmission">
+      <h2 id="transmission">Transmission et services tiers</h2>
+      <p>L’extension ne contient aucun outil d’analyse, publicité ou serveur de collecte.
+        Elle n’effectue aucune requête réseau propre. La synchronisation des réglages
+        est assurée par Chrome. Aucune donnée n’est vendue ni transmise à l’auteur.</p>
+    </section>
+
+    <section aria-labelledby="suppression">
+      <h2 id="suppression">Suppression</h2>
+      <p>La désinstallation supprime les données de stockage de l’extension dans Chrome.
+        La gestion de la synchronisation de votre compte reste accessible dans les
+        paramètres de Chrome et de votre compte Google.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Projet indépendant, non affilié à Netflix ni à Amazon.</p>
+  </footer>
+
+  <script src="src/popup/theme-picker.js"></script>
+</body>
+</html>

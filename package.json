@@ -1,0 +1,46 @@
+{
+  "name": "skipper",
+  "version": "2.0.1",
+  "description": "Extension Chrome (Manifest V3) qui passe automatiquement les génériques, les résumés et enchaîne les épisodes sur Netflix et Prime Video.",
+  "keywords": [
+    "chrome-extension",
+    "manifest-v3",
+    "netflix",
+    "prime-video",
+    "skip-intro",
+    "auto-skip",
+    "binge-watching"
+  ],
+  "homepage": "https://github.com/scorpio686/Skipper#readme",
+  "bugs": {
+    "url": "https://github.com/scorpio686/Skipper/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scorpio686/Skipper.git"
+  },
+  "author": "scorpio686",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test",
+    "audit": "npm audit --audit-level=low",
+    "package": "node scripts/package.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "banners": "node scripts/make-banners.mjs",
+    "screenshots": "node scripts/make-screenshots.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  },
+  "overrides": {
+    "minimatch": "^11.0.13"
+  }
+}
